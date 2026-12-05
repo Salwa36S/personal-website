@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Salwa AL Naabi">
+  <meta name="description"
+    content="Portfolio of Salwa AL-Naabi, a Software Engineering graduate training in frontend development.">
+  <link rel="icon" href="images/personal-img.jpg" type="image/jpeg">
+  <title>Personal website</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="introdct-sect">
+      <div class="photo">
+        <img src="images/personal-img.jpg" alt="personal img">
+      </div>
+
+      <div class="intro">
+        <h1>Salwa Developer</h1>
+        <h2>Frontend Developer Student</h2>
+        <p>Software Engineering graduate currently training in frontend development. I build responsive, user-friendly
+          web interfaces with CSS, HTML and JavaScript.</p>
+
+        <div class="buttons">
+          <a class="btn btn-primary" href="#work">View Projects →</a>
+          <a class="btn btn-secondary" href="files/Salwa_CV_Visual.pdf" download>
+            Download CV
+            <img src="images/downlod.png" alt="downlod">
+          </a>
+        </div>
+
+        <div class="socials">
+          <a href="https://github.com/Salwa36S" target="_blank">
+            <img src="images/GitHub.png" alt="GitHub">
+          </a>
+          <a href="https://www.linkedin.com/in/salwa-yaqoob-9a9055294" target="_blank">
+            <img src="images/LinkedIn.png" alt="LinkedIn">
+          </a>
+          <a href="mailto:yasalwa53@gmail.com">
+            <img src="images/Email.png" alt="Email">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="second-sec">
+      <div class="section-head">
+        <div>
+          <h2>Development Snapshot</h2>
+          <p class="look">A quick look at my learning and activity</p>
+        </div>
+        <span class="buli">actively building</span>
+      </div>
+
+      <div class="stat">
+        <div class="stat-card">
+          <h3>8th</h3>
+          <p class="stat-label">ICPC Oman</p>
+          <p class="stat-note">Sultanate-level competition</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>IEEE</h3>
+          <p class="stat-label">Member</p>
+          <p class="stat-note">since February 2023</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>ITEC</h3>
+          <p class="stat-label">Certified</p>
+          <p class="stat-note">App Development & Networking</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>10+</h3>
+          <p class="stat-label">Technologies</p>
+          <p class="stat-note">MERN, Java, Python, PHP, Dart</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sect-three">
+      <div class="jour">
+        <div class="journey">
+          <p class="rec-jou">Recent Journey</p>
+          <ul>
+            <li>
+              Started frontend training at Introduct Academy, learning Flexbox, CSS Grid and building this portfolio
+              <span class="date">Nov 2026</span>
+            </li>
+            <li>
+              Reached Stage 1 of the Nafath Training Program (AI track)
+              <span class="date">Oct 2026</span>
+            </li>
+            <li>
+              Built PadelFlow, a padel court booking platform with a Laravel backend and React frontend
+              <span class="date">Aug 2026</span>
+            </li>
+            <li>
+              Designed "Zaitna", a used-cooking-oil recycling platform, for the Ecohackathon at Oman Climate Week
+              <span class="date">Aug 2026</span>
+            </li>
+            <li>
+              Completed my graduation project: a Smart Student Attendance system using ML with fingerprint, face and
+              voice recognition
+              <span class="date">Graduation project</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="terminal">
+          <div class="term-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="term-title">~/portfolio — zsh</span>
+          </div>
+          <p class="cmd">whoami</p>
+          <p class="out">software-engineering-graduate</p>
+          <p class="cmd">currently-learning</p>
+          <p class="out out-blue">react, redux-toolkit, laravel</p>
+          <p class="cmd">workflow</p>
+          <p class="out">project-based learning</p>
+          <p class="cmd">status</p>
+          <p class="out">open to internships</p>
+        </div>
+      </div>
+
+      <div class="pills">
+        <span>3 Projects Built</span>
+        <span>MERN + Redux Toolkit</span>
+        <span>ICPC Oman, 8th Place</span>
+        <span>Open to Work</span>
+      </div>
+    </section>
+
+    <section class="projects" id="work">
+      <h2>Projects</h2>
+      <p class="subtitle">A collection of my recent work and learning projects</p>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <template id="project-card">
+      <div class="card">
+        <div class="banner">
+          <span class="icon"></span>
+        </div>
+        <div class="content">
+          <h3></h3>
+          <p class="description"></p>
+          <div class="tags"></div>
+          <p class="highlight"></p>
+          <div class="links">
+            <a class="code">Code</a>
+            <a class="demo">Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <section class="exper-sec">
+      <h2>Experience</h2>
+
+      <div class="timeline">
+
+        <article class="exp-item exp-purple">
+          <div class="exp-card">
+            <h3>Currently Looking For</h3>
+            <p class="exp-role">
+              <img src="images/target.png" alt="target icon">
+              Junior Frontend Developer Position
+            </p>
+            <ul>
+              <li>Open to internships and junior developer opportunities</li>
+              <li>Interested in product-focused teams and modern tech stacks</li>
+              <li>Motivated to grow as a frontend engineer and contribute to real projects</li>
+              <li>Eager to learn from experienced developers and collaborate with teams</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-item exp-blue">
+          <div class="exp-card">
+            <div class="exp-head">
+              <div>
+                <h3>Introduct Academy</h3>
+                <p class="exp-role">
+                  <img src="images/briefcase.png" alt="briefcase">
+                  Frontend Development Program
+                </p>
+              </div>
+              <p class="exp-meta">
+                <img src="images/calendar.png" alt="calendar">
+                Nov 2026 — Present
+              </p>
+            </div>
+            <ul>
+              <li>Learning responsive layout with Flexbox and CSS Grid</li>
+              <li>Building this portfolio website from scratch</li>
+              <li>Practicing frontend tasks and submitting them through Git and GitHub</li>
+              <li>Creating portfolio-ready projects</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-item exp-teal">
+          <div class="exp-card">
+            <div class="exp-head">
+              <div>
+                <h3>Application Development & Computer Networking Intern</h3>
+                <p class="exp-role">
+                  <img src="images/briefcase-two.png" alt="briefcase">
+                  Integrated Technologies LLC
+                </p>
+              </div>
+              <p class="exp-meta">
+                <img src="images/calendar.png" alt="calendar">
+                Aug — Sep 2025
+              </p>
+            </div>
+            <ul>
+              <li>Completed an accredited programme in application development and computer networking</li>
+              <li>Gained practical exposure to application development workflows and network infrastructure fundamentals
+              </li>
+              <li>Earned the ITEC certification, issued 14 Sep 2025</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="skills-sec">
+      <h2>Skills & Technologies</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card skill-frontend">
+          <h3>Frontend</h3>
+          <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Redux Toolkit</li>
+          </ul>
+        </div>
+
+        <div class="skill-card skill-styling">
+          <h3>Layout & Styling</h3>
+          <ul class="skill-list">
+            <li>Flexbox</li>
+            <li>CSS Grid</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card skill-tools">
+          <h3>Backend & Tools</h3>
+          <ul class="skill-list">
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>MongoDB</li>
+            <li>Laravel</li>
+            <li>Firebase</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+
+        <div class="skill-card skill-ai">
+          <h3>Other Languages & Interests</h3>
+          <ul class="skill-list">
+            <li>Java</li>
+            <li>Python</li>
+            <li>PHP</li>
+            <li>Dart</li>
+            <li>AI / ML</li>
+            <li>Cybersecurity</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="skills-note">Constantly learning and exploring new technologies to expand my skill set</p>
+    </section>
+
+    <section class="edu-sec">
+      <h2>Education</h2>
+
+      <div class="edu-list">
+
+        <article class="edu-card">
+          <div class="box">🎓</div>
+          <div class="edu-info">
+            <h3>Introduct Academy</h3>
+            <p class="edu-sub"><img src="images/cap.png" alt="Cap">Frontend Development Program</p>
+            <p class="edu-desc">Intensive frontend training covering responsive layout, Flexbox, CSS Grid, Git and
+              GitHub</p>
+          </div>
+          <p class="edu-date"><img src="images/calendar.png" alt="calendar">Nov 2026 — Present</p>
+        </article>
+
+        <article class="edu-card">
+          <div class="box">🎯</div>
+          <div class="edu-info">
+            <h3>University of Technology and Applied Sciences (UTAS) - Ibra</h3>
+            <p class="edu-sub"><img src="images/cap.png" alt="">Bachelor of Software Engineering</p>
+            <p class="edu-desc">Studied software engineering fundamentals, web development, databases and AI/ML</p>
+          </div>
+          <p class="edu-date"><img src="images/calendar.png" alt="calendar">Graduated 2026</p>
+        </article>
+
+        <article class="edu-card">
+          <div class="box">📚</div>
+          <div class="edu-info">
+            <h3>ITEC Certification</h3>
+            <p class="edu-sub"><img src="images/cap.png" alt="Cap">Application Development & Computer Networking</p>
+            <p class="edu-desc">Accredited programme completed with Integrated Technologies LLC, certificate issued 14
+              Sep 2025</p>
+          </div>
+          <p class="edu-date"><img src="images/calendar.png" alt="Calendar">Aug — Sep 2025</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="connect-sec">
+      <h2>Let's Connect</h2>
+      <p class="connect-lead">Available for junior frontend opportunities</p>
+      <p class="connect-sub">Feel free to reach out through any of these platforms</p>
+
+      <div class="connect-grid">
+        <a class="connect-card" href="https://github.com/Salwa36S" target="_blank">
+          <span class="connect-icon"><img src="images/GitHub.png" alt="GitHub"></span>
+          <strong>GitHub</strong>
+          <small>@Salwa36S</small>
+        </a>
+
+        <a class="connect-card" href="https://www.linkedin.com/in/salwa-yaqoob-9a9055294" target="_blank">
+          <span class="connect-icon"><img src="images/LinkedIn.png" alt="Linkend"></span>
+          <strong>LinkedIn</strong>
+          <small>Salwa AL-Naabi</small>
+        </a>
+
+        <a class="connect-card" href="mailto:yasalwa53@gmail.com">
+          <span class="connect-icon"><img src="images/Email.png" alt="Email"></span>
+          <strong>Email</strong>
+          <small>yasalwa53@gmail.com</small>
+        </a>
+
+        <a class="connect-card" href="https://wa.me/96872371845" target="_blank">
+          <span class="connect-icon"><img src="images/WhatsApp.png" alt="whatsApp"></span>
+          <strong>WhatsApp</strong>
+          <small>+968 7237 1845</small>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Salwa AL-Naabi</p>
+    <p class="footer-note">Open to learning, growing, and contributing to amazing projects</p>
+  </footer>
+</body>
+
+</html>
