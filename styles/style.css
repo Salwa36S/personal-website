@@ -200,17 +200,15 @@ a:focus-visible,
 .stat {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.stat-card {
+ padding: 1.25rem 1.5rem;
   border: 1px solid #F1F5F9;
   border-radius: 0.875rem;
 }
 
-.stat-card {
-  padding: 1.25rem 1.5rem;
-}
-
-.stat-card + .stat-card {
-  border-left: 1px solid #F1F5F9;
-}
 
 .stat-card h3 {
   color: #0F172B;
