@@ -175,7 +175,7 @@ a:focus-visible,
 }
 
 .buli {
-  display: inline-block;
+ 
   padding: 0.25rem 0.75rem;
   border-radius: 999px;
   background: #ECFDF5;
@@ -314,13 +314,21 @@ a:focus-visible,
 }
 
 .terminal {
-  padding: 1.25rem 1.5rem;
-  border-radius: 1rem;
+ 
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  border: 0.6px solid #F1F5F9;
+  border-radius: 14px;
   background: #020618;
   font-family: "Space Mono", monospace;
   font-size: 0.8125rem;
-  box-shadow: 0 20px 40px rgba(15, 23, 43, 0.25);
+
+  box-shadow:
+    0px 4px 6px -4px #0F172B33,
+    0px 10px 15px -3px #0F172B33;
 }
+
 
 .term-bar {
   margin-bottom: 1.25rem;
@@ -919,7 +927,7 @@ a:focus-visible,
   color: #90A1B9;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 650px) {
   main {
     margin: 1.25rem;
   }
