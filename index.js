@@ -45,6 +45,27 @@ const projects = [
     liveDemo: "",
 
     color: "purple"
+  },
+  {
+    title: "weather app",icon:'',
+    description:
+      "website show the weather conditions for user in current day and the rest of week.",
+
+    technologies: [
+      
+      "HTML",
+      "CSS"
+    ],
+
+    highlight:
+      "html and css .",
+
+    codeLink:
+      "https://github.com/Salwa36S/weather-app",
+
+    liveDemo: "",
+
+    color: "blue"
   }
 ];
 const template = document.querySelector("#project-card");
