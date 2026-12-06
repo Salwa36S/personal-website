@@ -24,28 +24,6 @@ const projects = [
 
     color: "blue"
   },
-
-  {
-    title: "SaveWell",icon:'',
-    description:
-      "A full-stack application organized into separate client-side and server-side components.",
-
-    technologies: [
-      "JavaScript",
-      "HTML",
-      "CSS"
-    ],
-
-    highlight:
-      "Separate frontend and backend project structure.",
-
-    codeLink:
-      "https://github.com/Salwa36S/savewell_app",
-
-    liveDemo: "",
-
-    color: "purple"
-  },
   {
     title: "weather app",icon:'',
     description:
